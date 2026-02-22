@@ -1,0 +1,91 @@
+{
+  "hash": "7e39d4a4",
+  "configHash": "1a994596",
+  "lockfileHash": "0fa57e1d",
+  "browserHash": "504f7636",
+  "optimized": {
+    "@angular/animations": {
+      "src": "../../../../../../node_modules/@angular/animations/fesm2022/animations.mjs",
+      "file": "@angular_animations.js",
+      "fileHash": "6cc16eda",
+      "needsInterop": false
+    },
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "4ad968b7",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "14d8faf1",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "d9c43ff4",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "249a47d6",
+      "needsInterop": false
+    },
+    "@material/web/button/elevated-button.js": {
+      "src": "../../../../../../node_modules/@material/web/button/elevated-button.js",
+      "file": "@material_web_button_elevated-button__js.js",
+      "fileHash": "1c17ec8b",
+      "needsInterop": false
+    },
+    "@material/web/button/filled-button.js": {
+      "src": "../../../../../../node_modules/@material/web/button/filled-button.js",
+      "file": "@material_web_button_filled-button__js.js",
+      "fileHash": "dd745f65",
+      "needsInterop": false
+    },
+    "@material/web/icon/icon.js": {
+      "src": "../../../../../../node_modules/@material/web/icon/icon.js",
+      "file": "@material_web_icon_icon__js.js",
+      "fileHash": "391af59a",
+      "needsInterop": false
+    },
+    "zone.js": {
+      "src": "../../../../../../node_modules/zone.js/fesm2015/zone.js",
+      "file": "zone__js.js",
+      "fileHash": "a0363ea5",
+      "needsInterop": true
+    },
+    "@material/web/button/outlined-button.js": {
+      "src": "../../../../../../node_modules/@material/web/button/outlined-button.js",
+      "file": "@material_web_button_outlined-button__js.js",
+      "fileHash": "de44d02e",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-S75SWWND": {
+      "file": "chunk-S75SWWND.js"
+    },
+    "chunk-GOWMAZVY": {
+      "file": "chunk-GOWMAZVY.js"
+    },
+    "chunk-646EGICA": {
+      "file": "chunk-646EGICA.js"
+    },
+    "chunk-FWXUVKAY": {
+      "file": "chunk-FWXUVKAY.js"
+    },
+    "chunk-PWBFEU2J": {
+      "file": "chunk-PWBFEU2J.js"
+    },
+    "chunk-BUZNSB3E": {
+      "file": "chunk-BUZNSB3E.js"
+    },
+    "chunk-N6O7YGN4": {
+      "file": "chunk-N6O7YGN4.js"
+    }
+  }
+}
