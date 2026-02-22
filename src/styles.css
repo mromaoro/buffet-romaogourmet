@@ -1,0 +1,50 @@
+/* Brand Identity: Romão Gourmet */
+:root {
+    /* Primary: Saddle Brown */
+    --md-sys-color-primary: #732D1B;
+    --md-sys-color-on-primary: #FFFFFF;
+    --md-sys-color-primary-container: #F4D4B0;
+    --md-sys-color-on-primary-container: #2C1810;
+
+    /* Secondary: Moss Green */
+    --md-sys-color-secondary: #7A7A65;
+    --md-sys-color-on-secondary: #FFFFFF;
+    --md-sys-color-secondary-container: #E0E0D0;
+    --md-sys-color-on-secondary-container: #2A2A20;
+
+    /* Surface & Background: Antique White (MANDATORY) */
+    --md-sys-color-surface: #F9E6CF;
+    --md-sys-color-on-surface: #2C1810;
+    --md-sys-color-background: #F9E6CF;
+    --md-sys-color-on-background: #2C1810;
+
+    /* Typography */
+    --md-ref-typeface-brand: 'Jost', sans-serif;
+    --md-ref-typeface-plain: 'Jost', sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--md-sys-color-background);
+    color: var(--md-sys-color-on-background);
+    font-family: 'Jost', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Material Web Customization */
+md-elevated-button,
+md-filled-button,
+md-outlined-button {
+    --md-sys-color-primary: #732D1B;
+    --md-filled-button-container-shape: 9999px;
+    /* Pill shape */
+    font-family: 'Jost', sans-serif;
+    font-weight: 600;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 700;
+}
